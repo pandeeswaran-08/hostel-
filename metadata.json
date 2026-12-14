@@ -1,0 +1,6 @@
+{
+  "name": "Hostel ERP",
+  "description": "Campus residential operations platform featuring Warden Command Center, Live Bed Map, Attendance Roll Call, and Student Self-Service Portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

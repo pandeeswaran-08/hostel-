@@ -1,0 +1,354 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attendance Roll Call — Hostel ERP Ops</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="906f3643062a24cc===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-50': '#F7F3EC',
+        'brand-100': '#E6D8C3',
+        'brand-200': '#D2C5B0',
+        'brand-500': '#556256',
+        'brand-600': '#3E4A3F',
+        'brand-700': '#283329',
+        'brand-900': '#3E4A3F',
+        'brand-950': '#30352F',
+        'status-success-bg': '#EBF0EA',
+        'status-success-text': '#3E4A3F',
+        'status-success-border': '#C2CEC0',
+        'status-warning-bg': '#F7EFE1',
+        'status-warning-text': '#78531A',
+        'status-warning-border': '#DFC79F',
+        'status-orange-bg': '#FFEDD5',
+        'status-orange-text': '#9A3412',
+        'status-orange-border': '#FDBA74',
+        'status-error-bg': '#FEE2E2',
+        'status-error-text': '#991B1B',
+        'status-error-border': '#FCA5A5',
+        'status-info-bg': '#DBEAFE',
+        'status-info-text': '#1E40AF',
+        'status-info-border': '#93C5FD',
+        'status-purple-bg': '#F3E8FF',
+        'status-purple-text': '#6B21A8',
+        'status-purple-border': '#D8B4FE',
+        'status-teal-bg': '#CCFBF1',
+        'status-teal-text': '#115E59',
+        'status-teal-border': '#5EEAD4',
+        'status-neutral-bg': '#F1F5F9',
+        'status-neutral-text': '#334155',
+        'status-neutral-border': '#CBD5E1',
+        'light-primary': '#3E4A3F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E6D8C3',
+        'light-on-primary-container': '#30352F',
+        'light-secondary': '#675D4C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EFE1CB',
+        'light-on-secondary-container': '#372F21',
+        'light-tertiary': '#3E2C2F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD5',
+        'light-on-error-container': '#930009',
+        'light-background': '#F7F3EC',
+        'light-on-background': '#30352F',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#30352F',
+        'light-surface-container-low': '#F7F3EC',
+        'light-surface-container': '#EFE9DF',
+        'light-surface-container-high': '#E6D8C3',
+        'light-on-surface-variant': '#63625A',
+        'light-outline': '#77766D',
+        'light-outline-variant': '#E4DDD2',
+        'light-inverse-surface': '#30352F',
+        'light-inverse-on-surface': '#F7F3EC',
+        'dark-primary': '#BDCABC',
+        'dark-on-primary': '#283329',
+        'dark-primary-container': '#3E4A3F',
+        'dark-on-primary-container': '#E7F4E5',
+        'dark-secondary': '#D2C5B0',
+        'dark-on-secondary': '#372F21',
+        'dark-secondary-container': '#4E4636',
+        'dark-on-secondary-container': '#EFE1CB',
+        'dark-tertiary': '#DCC0C3',
+        'dark-on-tertiary': '#3E2C2F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690004',
+        'dark-error-container': '#930009',
+        'dark-on-error-container': '#FFDAD5',
+        'dark-background': '#101411',
+        'dark-on-background': '#E0E3DD',
+        'dark-surface': '#191D19',
+        'dark-on-surface': '#E0E3DD',
+        'dark-surface-container-low': '#1D211D',
+        'dark-surface-container': '#272B27',
+        'dark-surface-container-high': '#323632',
+        'dark-on-surface-variant': '#C4C8C1',
+        'dark-outline': '#8E928C',
+        'dark-outline-variant': '#444843',
+        'dark-inverse-surface': '#E0E3DD',
+        'dark-inverse-on-surface': '#2D312D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; } @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; } }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-background pb-20">
+
+    <!-- Sticky Android Top App Bar (Shared Shell) -->
+    <header class="sticky top-0 z-30 h-14 bg-brand-900 text-light-on-primary px-page-margin flex items-center justify-between shadow-sm border-b border-brand-700">
+      <div class="flex items-center gap-3">
+        <button type="button" onclick="toggleSidebar(true)" aria-label="Open navigation sidebar" class="w-9 h-9 rounded-md bg-brand-700/60 border border-brand-500/60 flex items-center justify-center hover:bg-brand-700 transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-100">
+          <span class="material-symbols-outlined text-title-md text-brand-100" aria-hidden="true">menu</span>
+        </button>
+        <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary tracking-tight">Roll Call</span>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button type="button" aria-label="3 unread notifications" class="relative w-10 h-10 rounded-full bg-brand-700/60 border border-brand-500/60 flex items-center justify-center hover:bg-brand-700 transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-100">
+          <span class="material-symbols-outlined text-title-md text-brand-100" aria-hidden="true">notifications</span>
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute -top-0.5 -right-0.5 min-w-5 h-5 px-1 rounded-full bg-brand-100 text-brand-950 border border-brand-900 flex items-center justify-center font-label text-label-sm tabular-nums">3</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="flex-1 px-page-margin py-4 flex flex-col gap-4">
+
+      <!-- Session & Hostel Filter Bar (§3.6) -->
+      <section class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-3">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Block A · Floor 1</p>
+            <h1 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Mon, 14 Dec 2026</h1>
+          </div>
+          <div class="inline-flex rounded bg-light-surface-container p-1">
+            <button type="button" class="px-3 py-1.5 rounded bg-brand-600 text-light-on-primary font-label text-label-sm">Morning</button>
+            <button type="button" class="px-3 py-1.5 rounded text-light-on-surface-variant font-label text-label-sm">Evening</button>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between gap-2 pt-2.5 border-t border-light-outline-variant">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">28 residents · 1 absent</span>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-1.5 min-h-12 px-3.5 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-brand-700 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Mark All Present</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Resident 1: Present -->
+      <article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-3">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Karthik Nair</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant"><span class="font-mono">102-A</span> · 2nd Yr ECE</p>
+          </div>
+          <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-status-success-bg text-status-success-text border border-status-success-border font-label text-label-sm">Present</span>
+        </div>
+        <!-- 7-Option Segmented Toggle (§3.6) -->
+        <div class="grid grid-cols-7 gap-1" role="group" aria-label="Attendance status for Karthik Nair">
+          <button type="button" class="min-h-10 rounded bg-status-success-text text-light-on-primary font-label text-label-sm">P</button>
+          <button type="button" class="min-h-10 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">A</button>
+          <button type="button" class="min-h-10 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">L</button>
+          <button type="button" class="min-h-10 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">OL</button>
+          <button type="button" class="min-h-10 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">ML</button>
+          <button type="button" class="min-h-10 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">OD</button>
+          <button type="button" class="min-h-10 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">OP</button>
+        </div>
+      </article>
+
+      <!-- Resident 2: Absent with Mandatory Remark (§3.6) -->
+      <article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-3">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Rohan Deshmukh</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant"><span class="font-mono">104-B</span> · 3rd Yr Mech</p>
+          </div>
+          <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-status-error-bg text-status-error-text border border-status-error-border font-label text-label-sm">Absent</span>
+        </div>
+        <div class="grid grid-cols-7 gap-1" role="group" aria-label="Attendance status for Rohan Deshmukh">
+          <button type="button" class="min-h-10 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">P</button>
+          <button type="button" class="min-h-10 rounded bg-light-error text-light-on-error font-label text-label-sm">A</button>
+          <button type="button" class="min-h-10 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">L</button>
+          <button type="button" class="min-h-10 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">OL</button>
+          <button type="button" class="min-h-10 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">ML</button>
+          <button type="button" class="min-h-10 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">OD</button>
+          <button type="button" class="min-h-10 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">OP</button>
+        </div>
+        <label class="flex flex-col gap-1">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-status-error-text">Mandatory Absence Remark (min 3 chars)</span>
+          <input type="text" value="Not in room during 7:30 AM check; parent notified" class="w-full min-h-12 px-3 py-1.5 rounded-md bg-light-surface border border-status-error-border text-body-sm text-light-on-surface focus:border-brand-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+        </label>
+      </article>
+
+      <!-- Resident 3: On Approved Leave -->
+      <article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-3">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Vikram Singh</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant"><span class="font-mono">105-A</span> · 1st Yr Civil</p>
+          </div>
+          <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-status-info-bg text-status-info-text border border-status-info-border font-label text-label-sm">On Leave</span>
+        </div>
+        <div class="grid grid-cols-7 gap-1" role="group" aria-label="Attendance status for Vikram Singh">
+          <button type="button" class="min-h-10 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">P</button>
+          <button type="button" class="min-h-10 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">A</button>
+          <button type="button" class="min-h-10 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">L</button>
+          <button type="button" class="min-h-10 rounded bg-status-info-text text-light-on-primary font-label text-label-sm">OL</button>
+          <button type="button" class="min-h-10 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">ML</button>
+          <button type="button" class="min-h-10 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">OD</button>
+          <button type="button" class="min-h-10 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">OP</button>
+        </div>
+      </article>
+
+      <button type="button" class="w-full min-h-[48px] px-5 py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:bg-brand-700 transition-colors duration-state-change">Save Roll Call (28/28)</button>
+
+    </main>
+
+    <!-- Left Sidebar Navigation Drawer -->
+    <div id="sidebar-overlay" hidden class="fixed inset-0 z-40 flex">
+      <div onclick="toggleSidebar(false)" class="fixed inset-0 bg-light-on-background/40" aria-hidden="true"></div>
+      <aside aria-label="Sidebar Navigation" class="relative z-50 w-72 min-h-screen bg-brand-900 text-light-on-primary flex flex-col shadow-lg">
+        <div class="h-14 px-4 border-b border-brand-700 flex items-center justify-between shrink-0">
+          <div class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-md bg-brand-700 border border-brand-500/60 flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md text-brand-100" aria-hidden="true">apartment</span>
+            </div>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">Hostel ERP Ops</span>
+          </div>
+          <button type="button" onclick="toggleSidebar(false)" aria-label="Close navigation sidebar" class="w-9 h-9 rounded-full flex items-center justify-center text-brand-100 hover:bg-brand-700">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div class="flex-1 overflow-y-auto px-3 py-3 flex flex-col gap-1">
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-brand-200 px-3 py-1">Overview</p>
+          <a href="../warden-command-center/CommandCenter.html" class="flex items-center gap-3 min-h-11 px-3 py-2 rounded-md text-brand-100 hover:bg-brand-700/60 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Command Center</span>
+          </a>
+          <a href="../live-bed-map/LiveBedMap.html" class="flex items-center gap-3 min-h-11 px-3 py-2 rounded-md text-brand-100 hover:bg-brand-700/60 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">bed</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Live Bed Map</span>
+          </a>
+          <a href="AttendanceRollCall.html" aria-current="page" class="flex items-center gap-3 min-h-11 px-3 py-2 rounded-md bg-brand-100 text-brand-950 shadow-sm transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">fact_check</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Attendance Roll Call</span>
+          </a>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Floating Capsule Bottom Navigation Bar -->
+    <div class="fixed bottom-0 inset-x-0 z-30 px-page-margin pb-4 pointer-events-none">
+      <nav aria-label="Primary Navigation" class="pointer-events-auto max-w-md mx-auto h-16 rounded-full bg-light-surface border border-light-outline-variant shadow-lg px-2 grid grid-cols-4 items-center gap-1">
+        <a href="../warden-command-center/CommandCenter.html" class="flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-full text-light-on-surface-variant hover:bg-brand-100/60 hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 0, &#39;wght&#39; 400;" aria-hidden="true">dashboard</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Command</span>
+        </a>
+        <a href="../live-bed-map/LiveBedMap.html" class="flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-full text-light-on-surface-variant hover:bg-brand-100/60 hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 0, &#39;wght&#39; 400;" aria-hidden="true">bed</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Bed Map</span>
+        </a>
+        <a href="AttendanceRollCall.html" aria-current="page" class="flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-full bg-brand-600 text-light-on-primary shadow-sm transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1, &#39;wght&#39; 500;" aria-hidden="true">fact_check</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Roll Call</span>
+        </a>
+        <a href="../profile/Profile.html" class="flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-full text-light-on-surface-variant hover:bg-brand-100/60 hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 0, &#39;wght&#39; 400;" aria-hidden="true">account_circle</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Profile</span>
+        </a>
+      </nav>
+    </div>
+
+  </div>
+
+  <script>
+    function toggleSidebar(open) {
+      var el = document.getElementById('sidebar-overlay');
+      if (el) el.hidden = !open;
+    }
+    function previewProfilePhoto(input) {
+      if (input.files && input.files[0]) {
+        var reader = new FileReader();
+        reader.onload = function (e) {
+          var img = document.getElementById('sidebar-avatar-img');
+          var icon = document.getElementById('sidebar-avatar-icon');
+          img.src = e.target.result;
+          img.hidden = false;
+          icon.hidden = true;
+        };
+        reader.readAsDataURL(input.files[0]);
+      }
+    }
+  </script>
+
+
+</body></html>

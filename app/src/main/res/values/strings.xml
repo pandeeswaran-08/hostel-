@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Hostel ERP</string>
+    <string name="app_brand_title">Hostel ERP Ops</string>
+    <string name="app_brand_subtitle">Hostel Operations Platform</string>
+    <string name="app_version_badge">Android v2.4</string>
+    <string name="sign_in_hero_title">Campus residential ops, unified.</string>
+    <string name="sign_in_hero_subtitle">Exception-first wardenship, live bed inventory, and student self-service in one workspace.</string>
+    <string name="sign_in_title">Sign in to your portal</string>
+    <string name="sign_in_subtitle">Enter your institutional credentials or pick a demo role below.</string>
+    <string name="email_label">Institutional Email</string>
+    <string name="email_placeholder">you@hostelops.edu.in</string>
+    <string name="password_label">Password</string>
+    <string name="password_placeholder">Enter your password</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="sign_in_cta">Sign In to Portal</string>
+    <string name="quick_role_switch">Quick Role Switch (Demo)</string>
+    <string name="tap_to_prefill">Tap to pre-fill</string>
+    <string name="command_center_title">Command Center</string>
+    <string name="live_bed_map_title">Live Bed Map</string>
+    <string name="roll_call_title">Roll Call</string>
+    <string name="my_hostel_title">My Hostel</string>
+    <string name="profile_title">Profile</string>
+    <string name="sign_out">Sign Out</string>
+</resources>

@@ -1,0 +1,313 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — Hostel ERP Ops</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="906f3643062a24cc===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-50': '#F7F3EC',
+        'brand-100': '#E6D8C3',
+        'brand-200': '#D2C5B0',
+        'brand-500': '#556256',
+        'brand-600': '#3E4A3F',
+        'brand-700': '#283329',
+        'brand-900': '#3E4A3F',
+        'brand-950': '#30352F',
+        'status-success-bg': '#EBF0EA',
+        'status-success-text': '#3E4A3F',
+        'status-success-border': '#C2CEC0',
+        'status-warning-bg': '#F7EFE1',
+        'status-warning-text': '#78531A',
+        'status-warning-border': '#DFC79F',
+        'status-orange-bg': '#FFEDD5',
+        'status-orange-text': '#9A3412',
+        'status-orange-border': '#FDBA74',
+        'status-error-bg': '#FEE2E2',
+        'status-error-text': '#991B1B',
+        'status-error-border': '#FCA5A5',
+        'status-info-bg': '#DBEAFE',
+        'status-info-text': '#1E40AF',
+        'status-info-border': '#93C5FD',
+        'status-purple-bg': '#F3E8FF',
+        'status-purple-text': '#6B21A8',
+        'status-purple-border': '#D8B4FE',
+        'status-teal-bg': '#CCFBF1',
+        'status-teal-text': '#115E59',
+        'status-teal-border': '#5EEAD4',
+        'status-neutral-bg': '#F1F5F9',
+        'status-neutral-text': '#334155',
+        'status-neutral-border': '#CBD5E1',
+        'light-primary': '#3E4A3F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E6D8C3',
+        'light-on-primary-container': '#30352F',
+        'light-secondary': '#675D4C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EFE1CB',
+        'light-on-secondary-container': '#372F21',
+        'light-tertiary': '#3E2C2F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD5',
+        'light-on-error-container': '#930009',
+        'light-background': '#F7F3EC',
+        'light-on-background': '#30352F',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#30352F',
+        'light-surface-container-low': '#F7F3EC',
+        'light-surface-container': '#EFE9DF',
+        'light-surface-container-high': '#E6D8C3',
+        'light-on-surface-variant': '#63625A',
+        'light-outline': '#77766D',
+        'light-outline-variant': '#E4DDD2',
+        'light-inverse-surface': '#30352F',
+        'light-inverse-on-surface': '#F7F3EC',
+        'dark-primary': '#BDCABC',
+        'dark-on-primary': '#283329',
+        'dark-primary-container': '#3E4A3F',
+        'dark-on-primary-container': '#E7F4E5',
+        'dark-secondary': '#D2C5B0',
+        'dark-on-secondary': '#372F21',
+        'dark-secondary-container': '#4E4636',
+        'dark-on-secondary-container': '#EFE1CB',
+        'dark-tertiary': '#DCC0C3',
+        'dark-on-tertiary': '#3E2C2F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690004',
+        'dark-error-container': '#930009',
+        'dark-on-error-container': '#FFDAD5',
+        'dark-background': '#101411',
+        'dark-on-background': '#E0E3DD',
+        'dark-surface': '#191D19',
+        'dark-on-surface': '#E0E3DD',
+        'dark-surface-container-low': '#1D211D',
+        'dark-surface-container': '#272B27',
+        'dark-surface-container-high': '#323632',
+        'dark-on-surface-variant': '#C4C8C1',
+        'dark-outline': '#8E928C',
+        'dark-outline-variant': '#444843',
+        'dark-inverse-surface': '#E0E3DD',
+        'dark-inverse-on-surface': '#2D312D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; } @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; } }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-background">
+
+    <!-- Android Top Hero Banner (Deep Olive Auth Shell) -->
+    <header class="bg-brand-900 text-light-on-primary px-page-margin pt-8 pb-7 rounded-b-xl shadow-sm border-b border-brand-700">
+      <div class="flex items-center justify-between mb-5">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-md bg-brand-700 border border-brand-500/60 flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg text-brand-100" aria-hidden="true">apartment</span>
+          </div>
+          <div>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">Hostel ERP Ops</span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-brand-100">Hostel Operations Platform</p>
+          </div>
+        </div>
+        <span class="px-2.5 py-1 rounded-full bg-brand-700/70 border border-brand-500/60 font-label text-label-sm text-brand-100">Android v2.4</span>
+      </div>
+
+      <h1 data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-light-on-primary text-balance mb-2">
+        Campus residential ops, unified.
+      </h1>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-brand-100 mb-5">
+        Exception-first wardenship, live bed inventory, and student self-service in one workspace.
+      </p>
+
+      <!-- Live Highlights Strip -->
+      <div class="grid grid-cols-3 gap-gutter-sm">
+        <div class="bg-brand-950/50 border border-brand-700 rounded-md px-2.5 py-2">
+          <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary tabular-nums">118</p>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-brand-200">Beds free</p>
+        </div>
+        <div class="bg-brand-950/50 border border-brand-700 rounded-md px-2.5 py-2">
+          <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary tabular-nums">92.4%</p>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-brand-200">Occupancy</p>
+        </div>
+        <div class="bg-brand-950/50 border border-brand-700 rounded-md px-2.5 py-2">
+          <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary tabular-nums">6</p>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-brand-200">Role portals</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Sign-In Form -->
+    <main class="flex-1 px-page-margin py-6 flex flex-col gap-5">
+      <div>
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Sign in to your portal</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Enter your institutional credentials or pick a demo role below.</p>
+      </div>
+
+      <form id="login-form" class="flex flex-col gap-4" onsubmit="event.preventDefault(); showSignedInToast();">
+        <!-- Email Input -->
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5 w-full">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Institutional Email</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined text-title-md text-light-outline absolute left-3.5 pointer-events-none" aria-hidden="true">mail</span>
+            <input id="email-input" type="email" value="warden.boys@hostelops.edu.in" placeholder="you@hostelops.edu.in" inputmode="email" required class="w-full min-h-12 pl-10 pr-3.5 py-2.5 rounded-md bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-outline focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 focus:outline-none">
+          </div>
+        </label>
+
+        <!-- Password Input -->
+        <div class="flex flex-col gap-1.5 w-full">
+          <div class="flex items-center justify-between">
+            <label for="password-input" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Password</label>
+            <a href="#forgot-password" data-design-text-token="label-md" class="font-label text-label-md text-brand-600 hover:text-brand-700">Forgot password?</a>
+          </div>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined text-title-md text-light-outline absolute left-3.5 pointer-events-none" aria-hidden="true">lock</span>
+            <input id="password-input" type="password" value="HostelOps@2026" placeholder="Enter your password" required class="w-full min-h-12 pl-10 pr-11 py-2.5 rounded-md bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-outline focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 focus:outline-none">
+            <button type="button" onclick="togglePassword()" aria-label="Toggle password visibility" class="absolute right-2 w-9 h-9 rounded-full flex items-center justify-center text-light-outline hover:bg-light-surface-container">
+              <span id="eye-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Primary Sign-In Button -->
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-3 rounded-md bg-light-primary text-light-on-primary shadow-sm hover:bg-brand-700 active:bg-brand-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500 transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Sign In to Portal</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </button>
+      </form>
+
+      <!-- Demo Role Quick-Fill Pills (Dev Mode Spec §3.1) -->
+      <section class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-3">
+        <div class="flex items-center justify-between gap-2">
+          <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Quick Role Switch (Demo)</h3>
+          <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-brand-50 text-brand-700 border border-brand-100 font-label text-label-sm">Tap to pre-fill</span>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" onclick="fillRole(&#39;admin@hostelops.edu.in&#39;, &#39;Admin&#39;)" class="flex items-center gap-2 min-h-11 px-3 py-2 rounded-md bg-status-purple-bg text-status-purple-text border border-status-purple-border text-left hover:opacity-90 transition-opacity duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">admin_panel_settings</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Super Admin</span>
+          </button>
+          <button type="button" onclick="fillRole(&#39;warden.boys@hostelops.edu.in&#39;, &#39;Warden&#39;)" class="flex items-center gap-2 min-h-11 px-3 py-2 rounded-md bg-status-info-bg text-status-info-text border border-status-info-border text-left hover:opacity-90 transition-opacity duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shield_person</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Hostel Warden</span>
+          </button>
+          <button type="button" onclick="fillRole(&#39;staff.blockb@hostelops.edu.in&#39;, &#39;Staff&#39;)" class="flex items-center gap-2 min-h-11 px-3 py-2 rounded-md bg-status-warning-bg text-status-warning-text border border-status-warning-border text-left hover:opacity-90 transition-opacity duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">engineering</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Hostel Staff</span>
+          </button>
+          <button type="button" onclick="fillRole(&#39;gate.security@hostelops.edu.in&#39;, &#39;Security&#39;)" class="flex items-center gap-2 min-h-11 px-3 py-2 rounded-md bg-status-success-bg text-status-success-text border border-status-success-border text-left hover:opacity-90 transition-opacity duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">security</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Security Desk</span>
+          </button>
+          <button type="button" onclick="fillRole(&#39;arjun.verma@student.edu.in&#39;, &#39;Student&#39;)" class="flex items-center gap-2 min-h-11 px-3 py-2 rounded-md bg-brand-100 text-brand-900 border border-brand-200 text-left hover:opacity-90 transition-opacity duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">school</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Student</span>
+          </button>
+          <button type="button" onclick="fillRole(&#39;ramesh.verma@parent.edu.in&#39;, &#39;Parent&#39;)" class="flex items-center gap-2 min-h-11 px-3 py-2 rounded-md bg-status-teal-bg text-status-teal-text border border-status-teal-border text-left hover:opacity-90 transition-opacity duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">family_restroom</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Parent</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Inline Toast Feedback -->
+      <div id="auth-toast" hidden class="flex items-center gap-2.5 px-4 py-3 rounded-md bg-light-inverse-surface text-light-inverse-on-surface shadow-md">
+        <span class="material-symbols-outlined text-title-md text-status-success-border" aria-hidden="true">check_circle</span>
+        <span id="auth-toast-text" data-design-text-token="body-sm" class="font-body text-body-sm">Credentials loaded.</span>
+      </div>
+    </main>
+
+  </div>
+
+  <script>
+    function togglePassword() {
+      var input = document.getElementById('password-input');
+      var icon = document.getElementById('eye-icon');
+      if (input.type === 'password') {
+        input.type = 'text';
+        icon.textContent = 'visibility_off';
+      } else {
+        input.type = 'password';
+        icon.textContent = 'visibility';
+      }
+    }
+    function fillRole(email, roleName) {
+      document.getElementById('email-input').value = email;
+      document.getElementById('password-input').value = 'HostelOps@2026';
+      var toast = document.getElementById('auth-toast');
+      document.getElementById('auth-toast-text').textContent = roleName + ' credentials pre-filled.';
+      toast.hidden = false;
+    }
+    function showSignedInToast() {
+      var toast = document.getElementById('auth-toast');
+      document.getElementById('auth-toast-text').textContent = 'Authenticated — routing to portal dashboard.';
+      toast.hidden = false;
+    }
+  </script>
+
+
+</body></html>
